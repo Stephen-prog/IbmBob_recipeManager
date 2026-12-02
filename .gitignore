@@ -17,6 +17,7 @@ backend/.env
 # recipes.json is auto-generated at runtime; do not version it.
 # Commit seed.js instead to reproduce the initial data.
 backend/data/recipes.json
+backend/node_modules
 
 # === OS generated ============================================================
 .DS_Store
